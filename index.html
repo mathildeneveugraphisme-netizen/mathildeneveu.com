@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathilde Neveu, Product designer &amp; AI web designer</title>
+<meta name="description" content="French product designer and AI web designer based in Singapore. Apps, platforms and websites, designed by a human and sped up by AI.">
+<link rel="canonical" href="https://mathildeneveu.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mathildeneveu.com/">
+<meta property="og:title" content="Mathilde Neveu, Product designer &amp; AI web designer">
+<meta property="og:description" content="Digital experiences that feel human. Product design, website redesign and brand content, based in Singapore.">
+<meta property="og:image" content="https://mathildeneveu.com/assets/012cf7e18bd5affba9e408f743cff5cb.jpg">
+<meta name="theme-color" content="#2B1E17">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,350;1,6..72,400&amp;display=swap">
+<style>
+body{margin:0;background:#EFE8DE}
+a{color:#2F5FD0}a:hover{color:#1F45A8}
+.mn-marquee{display:flex;gap:24px;width:max-content;animation:mn-scroll 32s linear infinite}
+@keyframes mn-scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.mn-marquee{animation:none}}
+.mn-track{scrollbar-width:none}.mn-track::-webkit-scrollbar{display:none}
+.mn-btn-arrow:hover,.mn-btn-arrow:focus-visible{background:#A9CBF2 !important;color:#2B1E17 !important}
+.mn-btn{transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.mn-btn-fill:hover,.mn-btn-fill:focus-visible{background:#EDE6DC !important;color:#2B1E17 !important}
+.mn-link-t{transition:color .2s ease}
+.mn-link-t:hover,.mn-link-t:focus-visible{color:#4F7FE0 !important}
+.mn-link-t.on-dark:hover{color:#D3E5FB !important}
+.mn-btn-icon:hover,.mn-btn-icon:focus-visible{background:#EFE8DE !important;border-color:#EFE8DE !important;color:#6B4F3C !important}
+.mn-btn-ghost:hover,.mn-btn-ghost:focus-visible{background:#EFE8DE !important;border-color:#EFE8DE !important;color:#000000 !important}
+.mn-btn-ghost.on-light:hover,.mn-btn-ghost.on-light:focus-visible{background:#E6DDD0 !important;border-color:#C69A6D !important;color:#000000 !important}
+@media (max-width: 1100px){.mn-hero-row{flex-wrap:nowrap !important;gap:40px !important}.mn-hero-text{flex:1 1 0 !important}.mn-hero-photo{flex:0 0 34% !important;min-width:200px !important;max-width:340px}.mn-hero-h1{font-size:54px !important}}
+@media (max-width: 640px){.mn-hero-row{flex-wrap:wrap !important}.mn-hero-text{flex:1 1 100% !important}.mn-hero-photo{flex:0 1 320px !important}.mn-hero-h1{font-size:42px !important}}
+@keyframes mnDrift1{0%{translate:0 0;scale:1}33%{translate:-7% 5%;scale:1.12}66%{translate:5% -4%;scale:.94}100%{translate:-3% -6%;scale:1.06}}
+@keyframes mnDrift2{0%{translate:0 0;scale:1}50%{translate:9% 7%;scale:1.18}100%{translate:3% -5%;scale:.92}}
+.mn-halo1{animation:mnDrift1 18s ease-in-out infinite alternate}
+.mn-halo2{animation:mnDrift2 14s ease-in-out infinite alternate}
+@media (prefers-reduced-motion: reduce){.mn-halo1,.mn-halo2{animation:none}}
+.mn-ch{animation:mnType .01s steps(1,end) both}
+.mn-dot{display:inline-block;animation:mnType .01s steps(1,end) 1.35s both,mnBlink .5s steps(1) 1.45s 2}
+@keyframes mnType{from{opacity:0}to{opacity:1}}
+@keyframes mnBlink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.mn-ch,.mn-dot{animation:none !important;opacity:1 !important}}
+/* ===== Dark theme (WCAG AA: body text >= 4.5:1, large text and UI >= 3:1) ===== */
+.mn-dark [style*="background: #EFE8DE"],.mn-dark [style*="background: rgb(239, 232, 222)"]{background:#1C1511 !important}
+.mn-dark [style*="background: #F1EBE2"],.mn-dark [style*="background: rgb(241, 235, 226)"]{background:#211913 !important}
+.mn-dark [style*="background: #FFFFFF"],.mn-dark [style*="background: rgb(255, 255, 255)"]{background:#2B211A !important}
+.mn-dark [style*="background: #E6DDD0"],.mn-dark [style*="background: rgb(230, 221, 208)"]{background:#2B211A !important}
+.mn-dark [style*="background: #E3ECFB"],.mn-dark [style*="background: rgb(227, 236, 251)"],.mn-dark [style*="background: #D6E5F9"],.mn-dark [style*="background: rgb(214, 229, 249)"],.mn-dark [style*="background: rgb(227,236,251)"]{background:rgba(169,203,242,0.14) !important}
+.mn-dark [style*="color: #3A2A22"],.mn-dark [style*="color: rgb(58, 42, 34)"]{color:#E6DCCF !important}
+.mn-dark [style*="color: #2B1E17"],.mn-dark [style*="color: rgb(43, 30, 23)"]{color:#F1E9DF !important}
+.mn-dark [style*="color: #6B5545"],.mn-dark [style*="color: rgb(107, 85, 69)"]{color:#C2AF9C !important}
+.mn-dark [style*="color: #1F45A8"],.mn-dark [style*="color: rgb(31, 69, 168)"],.mn-dark [style*="color: rgb(31,69,168)"]{color:#A9CBF2 !important}
+.mn-dark [style*="color: #2F5FD0"],.mn-dark [style*="color: rgb(47, 95, 208)"]{color:#8DB6F0 !important}
+.mn-dark [style*="border-bottom: 1px solid #2B1E17"],.mn-dark [style*="border-bottom: 1px solid rgb(43, 30, 23)"]{border-bottom-color:#5A4838 !important}
+.mn-dark [style*="height: 1px"][style*="background: #2B1E17"],.mn-dark [style*="height: 1px"][style*="background: rgb(43, 30, 23)"]{background:#5A4838 !important}
+.mn-dark [style*="#DCD2C4"],.mn-dark [style*="rgb(220, 210, 196)"]{border-color:#3A2E25 !important}
+.mn-dark [style*="border: 1.5px dashed #C69A6D"],.mn-dark [style*="border: 1.5px dashed rgb(198, 154, 109)"]{border-color:#8A6A4C !important}
+.mn-dark .mn-marquee img{filter:brightness(0) invert(0.9) sepia(0.15)}
+.mn-dark article,.mn-dark [style*="background: #FFFFFF"][style*="border-radius"],.mn-dark [style*="background: rgb(255, 255, 255)"][style*="border-radius"],.mn-dark #contact-card{box-shadow:inset 0 0 0 1px rgba(237,230,220,0.12) !important}
+.mn-dark .mn-btn-fill{color:#1B1410 !important}
+.mn-dark .mn-btn-ghost.on-light{background:transparent !important}
+.mn-dark .mn-btn-ghost.on-light:hover,.mn-dark .mn-btn-ghost.on-light:focus-visible{background:#3A2E25 !important;color:#FFFFFF !important;border-color:#C69A6D !important}
+.mn-dark .mn-link-t:hover{color:#D3E5FB !important}
+.mn-dark [style*="color: #4A3A30"],.mn-dark [style*="color: rgb(74, 58, 48)"]{color:#D8CBBE !important}
+.mn-dark a{color:#A9CBF2}
+.mn-only-dark{display:none !important}
+.mn-dark .mn-only-dark{display:block !important}
+.mn-dark .mn-only-light{display:none !important}
+.mn-dark .mn-marquee img.mn-only-dark{filter:none}
+.mn-root.mn-dark{background:#17110D !important;color:#E6DCCF !important;color-scheme:dark}
+.mn-root a:focus-visible,.mn-root button:focus-visible{outline:2px solid #2F5FD0;outline-offset:3px}
+.mn-root.mn-dark a:focus-visible,.mn-root.mn-dark button:focus-visible{outline-color:#A9CBF2}
+.mn-marquee.is-paused,.mn-marquee:hover{animation-play-state:paused}
+.mn-dark [style*="background: rgb(237, 230, 220)"][style*="color"],.mn-dark [style*="background: #EDE6DC"][style*="color"]{color:#2B1E17 !important}
+.mn-knob{transition:transform .5s cubic-bezier(.34,1.45,.55,1),width .3s ease;will-change:transform}
+.mn-lang-btn{transition:color .35s ease .08s}
+.mn-lang-btn:hover{color:#FFFFFF !important}
+.mn-lang-btn[aria-pressed="true"]:hover{color:#2B1E17 !important}
+.mn-dark .mn-lang-btn[aria-pressed="true"]{color:#2B1E17 !important}
+.mn-mob-only{display:none}
+.mn-wwm-short{display:none}
+.mn-theme-mob{display:none !important}
+.mn-btn-icon{position:relative}
+.mn-theme-tip{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);white-space:nowrap;font-size:12px;font-weight:600;line-height:1;letter-spacing:0;padding:7px 10px;border-radius:8px;background:#EDE6DC;color:#2B1E17;box-shadow:0 6px 18px rgba(0,0,0,0.25);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:6}
+.mn-theme-tip.mn-tip-on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion: reduce){.mn-theme-tip{transition:none}}
+@media (hover: none){.mn-spot{display:none !important}}
+@media (prefers-reduced-motion: reduce){.mn-knob,.mn-lang-btn{transition:none}}
+@media (max-width: 640px){
+#top{padding:52px 20px 64px !important}
+#nav-bar{margin:-52px -20px 40px !important}
+.mn-nav{padding:14px 20px !important;flex-wrap:nowrap !important}
+.mn-logo [style*="font-size: 32px"]{font-size:26px !important}
+.mn-logo [style*="font-size: 29px"]{font-size:23px !important}
+.mn-nav-links{display:none !important}
+.mn-burger{display:flex !important;flex:0 0 auto}
+.mn-nav-open .mn-nav-links{display:flex !important;position:absolute;top:100%;left:0;right:0;z-index:5;flex-direction:column;align-items:center !important;gap:22px !important;padding:28px 20px 32px;background:#1C130F;border-bottom:1px solid rgba(237,230,220,0.16);box-shadow:0 28px 48px rgba(0,0,0,0.4);font-size:24px !important;font-weight:600 !important}
+.mn-nav-open .mn-nav-links > a.mn-btn{align-self:stretch;text-align:center;font-size:16px;padding:16px 20px !important}
+.mn-hero-row{gap:40px !important}
+.mn-hero-text{gap:22px !important}
+.mn-hero-h1{font-size:40px !important}
+.mn-hero-text > p[style*="font-size: 19px"]{font-size:17px !important}
+.mn-hero-text > p[style*="letter-spacing: 0.14em"]{font-size:12px !important}
+.mn-hero-photo{flex:1 1 100% !important;min-width:0 !important;max-width:none !important}
+#services,#process,#about{padding:72px 20px !important}
+#work,#videos{padding:0 20px 72px !important}
+#videos,#process{position:relative !important;top:auto !important}
+#process{border-radius:28px 28px 0 0 !important}
+#contact{padding:0 20px 16px !important}
+#contact-card{padding:44px 24px !important;border-radius:24px !important}
+#footer{padding:28px 20px !important}
+.mn-root h2[style*="font-size: 48px"]{font-size:34px !important}
+.mn-root h2[style*="font-size: 40px"]{font-size:30px !important}
+.mn-root article[style*="padding: 36px"]{padding:28px !important}
+.mn-root [style*="gap: 56px"]{gap:36px !important}
+.mn-root [style*="gap: 72px"]{gap:44px !important}
+.mn-root p[style*="font-size: 19px"]{font-size:17px !important}
+.mn-btn-arrow{display:none !important}
+[data-carousel] [style*="backdrop-filter"]{display:none !important}
+.mn-track{padding:14px 20px 32px !important;margin:-14px -20px -24px !important;scroll-padding:0 20px !important;gap:16px !important}
+.mn-track > div{flex:0 0 84% !important;min-width:0 !important}
+#about [style*="right: -24px"]{right:12px !important}
+.mn-desk-only{display:none !important}
+.mn-mob-only{display:inline !important}
+.mn-theme-desk{display:none !important}
+.mn-theme-mob{display:flex !important;margin-left:auto;flex:0 0 auto}
+.mn-recruit{flex:1 1 100%;justify-content:flex-end;flex-wrap:wrap;gap:8px 12px !important}
+.mn-recruit .mn-btn{white-space:nowrap;padding:12px 18px !important;font-size:15px}
+.mn-recruit > span{font-size:13px !important}
+.mn-spot{display:none !important}
+html[lang="fr"] .mn-wwm-long{display:none}
+html[lang="fr"] .mn-wwm-short{display:inline}
+.mn-web-grid{grid-template-columns:repeat(3,84%) !important;gap:16px !important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;padding:0 20px 8px;margin:0 -20px;scrollbar-width:none}
+.mn-web-grid::-webkit-scrollbar{display:none}
+.mn-web-bar{display:block !important}
+.mn-web-grid > div{scroll-snap-align:start}
+.mn-web-grid > h3{position:sticky;left:0;width:calc(100vw - 40px);max-width:350px;box-sizing:border-box;justify-self:start}
+#contact-card .mn-btn{flex:1 1 100%;justify-content:center;text-align:center}
+#about span[style*="padding: 10px 18px"]{padding:8px 14px !important;font-size:14px !important}
+#footer [style*="grid-template-columns"]{grid-template-columns:1fr !important;justify-items:center;text-align:center}
+#footer [style*="justify-content: flex-end"]{justify-content:center !important;gap:20px !important}
+}
+
+.mn-spot{}
+.mn-dark .mn-spot{background-image:radial-gradient(circle, rgba(237,230,220,0.55) 1.4px, transparent 2.1px) !important}
+</style>
+<style>.sc-if{display:contents}.sc-if[data-off]{display:none}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div class="mn-root {{themeClass}}" style="margin-top: {{shiftY}}px; font-family: Figtree, system-ui, sans-serif; color: #3A2A22; background: #EFE8DE; overflow-x: clip; min-height: 100vh; display: flex; flex-direction: column">
+
+
+
+<!-- HERO (parallax) -->
+<section id="top" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; overflow: hidden; color: #EDE6DC; padding: 72px 32px 120px; background: linear-gradient(160deg, #2B1E17 0%, #1C130F 100%)">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(237,230,220,0.55) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotHM}}; mask-image: {{spotHM}}; opacity: {{spotHO}}; transition: opacity .35s ease"></div>
+<div aria-hidden="true" class="mn-halo1" style="position: absolute; left: -10%; right: -10%; top: -20%; bottom: -40%; background: radial-gradient(circle at 78% 62%, rgba(198,154,109,0.30) 0%, rgba(198,154,109,0) 40%); transform: translateY({{haloY1}}px); will-change: transform"></div>
+<div aria-hidden="true" class="mn-halo2" style="position: absolute; left: -10%; right: -10%; top: -20%; bottom: -40%; background: radial-gradient(circle at 12% 18%, rgba(79,139,255,0.16) 0%, rgba(79,139,255,0) 36%); transform: translateY({{haloY2}}px); will-change: transform"></div>
+<div aria-hidden="true" style="position: absolute; inset: -60px 0; transform: translateY({{gridY}}px); background-image: linear-gradient(rgba(237,220,200,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(237,220,200,0.07) 1px, transparent 1px); background-size: 48px 48px; -webkit-mask-image: radial-gradient(ellipse at center, #000 25%, transparent 80%); mask-image: radial-gradient(ellipse at center, #000 25%, transparent 80%)"></div>
+<!-- NAV (inside hero, shares its background) -->
+<header id="nav-bar" class="{{navClass}}" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; z-index: 2; margin: -72px -32px 72px; background: transparent; color: #EDE6DC; border-bottom: 1px solid rgba(237,230,220,0.16)">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(237,230,220,0.55) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotNM}}; mask-image: {{spotNM}}; opacity: {{spotNO}}; transition: opacity .35s ease"></div>
+<nav class="mn-nav" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" aria-label="Mathilde Neveu, home" class="mn-logo" onClick="{{closeNav}}" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #EDE6DC">
+<span style="display: flex; align-items: baseline; gap: 5px; line-height: 1; color: #EDE6DC"><span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; font-variation-settings: 'opsz' 72; letter-spacing: -0.7px; font-size: 32px"><span class="mn-ch" style="animation-delay: 0.20s">M</span><span class="mn-ch" style="animation-delay: 0.28s">a</span><span class="mn-ch" style="animation-delay: 0.36s">t</span><span class="mn-ch" style="animation-delay: 0.44s">h</span><span class="mn-ch" style="animation-delay: 0.52s">i</span><span class="mn-ch" style="animation-delay: 0.60s">l</span><span class="mn-ch" style="animation-delay: 0.68s">d</span><span class="mn-ch" style="animation-delay: 0.76s">e</span></span><span style="font-family: Figtree, sans-serif; font-weight: 700; letter-spacing: -1px; font-size: 29px"><span class="mn-ch" style="animation-delay: 0.90s">N</span><span class="mn-ch" style="animation-delay: 0.98s">e</span><span class="mn-ch" style="animation-delay: 1.06s">v</span><span class="mn-ch" style="animation-delay: 1.14s">e</span><span class="mn-ch" style="animation-delay: 1.22s">u</span><span class="mn-dot" style="color: #A9CBF2; margin-left: 0.06em">.</span></span></span>
+</a>
+<button type="button" class="mn-btn mn-btn-icon mn-theme-mob" aria-label="{{themeLabel}}" aria-pressed="{{isDark}}" onClick="{{toggleTheme}}" style="display: none; width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4); background: transparent; color: #EDE6DC; align-items: center; justify-content: center; cursor: pointer; padding: 0"><span class="mn-theme-tip {{tipClass}}">{{themeTip}}</span><sc-if value="{{isDark}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLight}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg></sc-if></button>
+<button type="button" class="mn-btn mn-burger" aria-label="{{menuLabel}}" aria-expanded="{{navOpen}}" aria-controls="mn-nav-links" onClick="{{toggleNav}}" style="display: none; width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4); background: transparent; color: #EDE6DC; align-items: center; justify-content: center; cursor: pointer; padding: 0"><sc-if value="{{navOpen}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></sc-if><sc-if value="{{navClosed}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></sc-if></button>
+<div id="mn-nav-links" class="mn-nav-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="#services" onClick="{{closeNav}}" style="color: #EDE6DC; text-decoration: none">Services</a>
+<a href="#work" onClick="{{closeNav}}" style="color: #EDE6DC; text-decoration: none">Work</a>
+<a href="#about" onClick="{{closeNav}}" style="color: #EDE6DC; text-decoration: none">About</a>
+<div role="group" aria-label="Language" style="position: relative; display: flex; gap: 2px; padding: 2px; border: 1px solid rgba(255,255,255,0.4); border-radius: 999px"><span aria-hidden="true" class="mn-knob" style="position: absolute; top: 2px; left: 2px; width: 44px; height: 36px; border-radius: 999px; background: #EDE6DC; box-shadow: 0 2px 8px rgba(0,0,0,0.25); transform: translateX({{knobX1}}px)"></span><button type="button" aria-pressed="{{isEn}}" onClick="{{setEn}}" class="mn-lang-btn" style="position: relative; z-index: 1; height: 36px; width: 44px; border: none; border-radius: 999px; background: transparent; font-family: Figtree, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; {{enStyle}}">EN</button><button type="button" aria-pressed="{{isFr}}" onClick="{{setFr}}" class="mn-lang-btn" style="position: relative; z-index: 1; height: 36px; width: 44px; border: none; border-radius: 999px; background: transparent; font-family: Figtree, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; {{frStyle}}">FR</button></div>
+<button type="button" class="mn-btn mn-btn-icon mn-theme-desk" aria-label="{{themeLabel}}" aria-pressed="{{isDark}}" onClick="{{toggleTheme}}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4); background: transparent; color: #EDE6DC; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><span class="mn-theme-tip {{tipClass}}">{{themeTip}}</span><sc-if value="{{isDark}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLight}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg></sc-if></button>
+<a href="#contact" onClick="{{closeNav}}" class="mn-btn mn-btn-fill" style="background: linear-gradient(135deg, #C2DAF7 0%, #A9CBF2 55%, #93BCEF 100%); color: #2B1E17; padding: 12px 20px; border-radius: 999px; text-decoration: none; font-weight: 600">Let's talk</a>
+</div>
+</nav>
+</header>
+<div class="mn-hero-row" style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div class="mn-hero-text" style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px; transform: translateY({{heroTextY}}px); opacity: {{heroTextOp}}; will-change: transform, opacity">
+<div role="group" aria-label="Language" style="position: relative; align-self: flex-start; display: flex; gap: 2px; padding: 2px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4)"><span aria-hidden="true" class="mn-knob" style="position: absolute; top: 2px; left: 2px; width: 60px; height: 44px; border-radius: 999px; background: #EDE6DC; box-shadow: 0 2px 8px rgba(0,0,0,0.25); transform: translateX({{knobX2}}px)"></span><button type="button" aria-pressed="{{isEn}}" onClick="{{setEn}}" class="mn-lang-btn" style="position: relative; z-index: 1; height: 44px; width: 60px; border: none; border-radius: 999px; background: transparent; font-family: Figtree, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; {{enStyle}}">EN</button><button type="button" aria-pressed="{{isFr}}" onClick="{{setFr}}" class="mn-lang-btn" style="position: relative; z-index: 1; height: 44px; width: 60px; border: none; border-radius: 999px; background: transparent; font-family: Figtree, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; {{frStyle}}">FR</button></div>
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #C69A6D">Product designer · AI web designer · Digital communication &amp; content</p>
+<h1 class="mn-hero-h1" style="margin: 0; font-size: 68px; line-height: 1.04; font-weight: 700; letter-spacing: -0.035em">Digital experiences that feel <em style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; font-variation-settings: 'opsz' 72; letter-spacing: -0.01em">human</em><span style="color: #A9CBF2">.</span></h1>
+<p style="margin: 0; max-width: 540px; font-size: 19px; line-height: 1.6; color: #D9CFC2">Apps, platforms and websites, from user research to launch, plus the visuals and motion that bring them to life. Product design at heart, web and content by passion.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#work" class="mn-btn mn-btn-fill" style="background: linear-gradient(135deg, #C2DAF7 0%, #A9CBF2 55%, #93BCEF 100%); color: #2B1E17; padding: 16px 26px; border-radius: 999px; font-weight: 600; text-decoration: none">See my work</a>
+<a href="#contact" class="mn-btn mn-btn-ghost" style="border: 1px solid #C69A6D; color: #EDE6DC; padding: 15px 25px; border-radius: 999px; font-weight: 600; text-decoration: none"><span class="mn-wwm-long">Work with me</span><span class="mn-wwm-short">Contact</span></a>
+</div>
+<p style="margin: 0; display: flex; align-items: flex-start; gap: 8px; font-size: 15px; line-height: 1.5; color: #D9CFC2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9CBF2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 3px"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>French designer based in Singapore · Open to freelance &amp; full-time roles</p>
+</div>
+<div class="mn-hero-photo" style="flex: 0 1 420px; min-width: 260px; position: relative">
+<img src="assets/012cf7e18bd5affba9e408f743cff5cb.jpg" alt="Portrait of Mathilde Neveu" style="transform: translateY({{photoY}}px); display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 24px; border: 1px solid rgba(198,154,109,0.35); box-shadow: 0 30px 60px rgba(0,0,0,0.35)">
+</div>
+</div>
+</section>
+
+<!-- LOGOS -->
+<section id="logos" aria-label="They trusted me" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; background: #F1EBE2; padding: 44px 0 0">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(47,95,208,0.75) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotLM}}; mask-image: {{spotLM}}; opacity: {{spotLO}}; transition: opacity .35s ease"></div>
+<div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 24px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #1F45A8">They trusted me</p>
+<button type="button" class="mn-btn" aria-label="{{marqueeLabel}}" aria-pressed="{{marqueeOff}}" onClick="{{toggleMarquee}}" style="width: 28px; height: 28px; border-radius: 999px; border: 1px solid #6B5545; background: transparent; color: #6B5545; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer"><sc-if value="{{ marqueeOff }}"><svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" fill="currentColor"></path></svg></sc-if><sc-if value="{{ marqueeOn }}"><svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"></path></svg></sc-if></button>
+</div>
+<div style="overflow: hidden">
+<div class="mn-marquee {{marqueeClass}}" style="gap: 24px; align-items: center">
+<div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/d8e14e1decf568ddb9662310b2b619ef.png" alt="Decathlon" style="height: 26px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img class="mn-only-light" src="assets/c99d378a6014f2795e191849e3fa6365.svg" alt="Michelin" style="height: 44px; width: auto; display: block; transform: translateY(-7px)"><img class="mn-only-dark" src="assets/75cda3fa088867c821de48c9126d54e9.png" alt="Michelin" style="height: 44px; width: auto; transform: translateY(-7px)"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/96535b8ab860a75c9fb914dacde43b73.png" alt="La French Tech Singapore" style="height: 48px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/1974aec01bdaa1084d38e3991ed0e1c2.png" alt="CMA CGM" style="height: 50px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/c7427c05a64bd0645b92f756acb96188.png" alt="Enedis" style="height: 30px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/75bd0d5f4331a92b52e7998d7222cf55.png" alt="UEX" style="height: 40px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/faf56b281cd2fe0d65cef8979fe3d979.png" alt="Paris Musées" style="height: 50px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/90648725024b7b56b5ac34827daabb3f.png" alt="Repetto" style="height: 30px; width: auto; display: block"></div>
+<div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/d8e14e1decf568ddb9662310b2b619ef.png" alt="Decathlon" style="height: 26px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img class="mn-only-light" src="assets/c99d378a6014f2795e191849e3fa6365.svg" alt="Michelin" style="height: 44px; width: auto; display: block; transform: translateY(-7px)"><img class="mn-only-dark" src="assets/75cda3fa088867c821de48c9126d54e9.png" alt="Michelin" style="height: 44px; width: auto; transform: translateY(-7px)"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/96535b8ab860a75c9fb914dacde43b73.png" alt="La French Tech Singapore" style="height: 48px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/1974aec01bdaa1084d38e3991ed0e1c2.png" alt="CMA CGM" style="height: 50px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/c7427c05a64bd0645b92f756acb96188.png" alt="Enedis" style="height: 30px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/75bd0d5f4331a92b52e7998d7222cf55.png" alt="UEX" style="height: 40px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/faf56b281cd2fe0d65cef8979fe3d979.png" alt="Paris Musées" style="height: 50px; width: auto; display: block"></div><div style="flex: 0 0 auto; height: 64px; padding: 0 28px; display: flex; align-items: center"><img src="assets/90648725024b7b56b5ac34827daabb3f.png" alt="Repetto" style="height: 30px; width: auto; display: block"></div>
+</div>
+</div>
+<div aria-hidden="true" style="margin-top: 48px; height: 1px; background: #2B1E17"></div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; overflow: hidden; padding: 120px 32px; background: #F1EBE2">
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(circle, rgba(107,79,60,0.30) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(circle at 0% 0%, #000 0%, transparent 34%); mask-image: radial-gradient(circle at 0% 0%, #000 0%, transparent 34%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(circle, rgba(89,84,104,0.30) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 36%); mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 36%)"></div>
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(47,95,208,0.75) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotSM}}; mask-image: {{spotSM}}; opacity: {{spotSO}}; transition: opacity .35s ease"></div>
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<h2 style="margin: 0; max-width: 640px; font-size: 48px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em">Designed by a human<span style="color: #2F5FD0">.</span><br>Sped up by AI<span style="color: #2F5FD0">.</span></h2>
+<a href="#contact" class="mn-btn mn-btn-ghost on-light" style="background: #EFE8DE; border: 1px solid #C69A6D; color: #2B1E17; padding: 15px 25px; border-radius: 999px; font-weight: 600; text-decoration: none">Let's talk about your project</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<article style="background: #FFFFFF; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; color: #2F5FD0">01</span>
+<h3 style="margin: 0; font-size: 26px; font-weight: 600">Website redesign</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6">UX audit of your current site, then a clearer, faster and more modern version.</p>
+</article>
+<article style="position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(circle at 90% 100%, rgba(198,154,109,0.30) 0%, rgba(198,154,109,0) 55%), radial-gradient(circle at 0% 0%, rgba(79,139,255,0.14) 0%, rgba(169,203,242,0) 45%), linear-gradient(160deg, #2B1E17 0%, #1C130F 100%); color: #EDE6DC; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; color: #A9CBF2">02</span>
+<h3 style="margin: 0; font-size: 26px; font-weight: 600">Website in days</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D9CFC2">A new site designed and built with AI tools: structure, copy, visuals and launch.</p>
+</article>
+<article style="background: #FFFFFF; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; color: #2F5FD0">03</span>
+<h3 style="margin: 0; font-size: 26px; font-weight: 600">Brand &amp; content</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6">Logo, social visuals and content to bring your brand to life on every channel.</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- WORK -->
+<section id="work" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; overflow: hidden; padding: 0 32px 120px; background: #F1EBE2">
+<div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(77,87,134,0.30) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(circle at 100% 0%, #000 0%, transparent 38%); mask-image: radial-gradient(circle at 100% 0%, #000 0%, transparent 38%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(65,90,164,0.30) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(circle at 0% 100%, #000 0%, transparent 34%); mask-image: radial-gradient(circle at 0% 100%, #000 0%, transparent 34%)"></div>
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(circle, rgba(47,95,208,0.75) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotWM}}; mask-image: {{spotWM}}; opacity: {{spotWO}}; transition: opacity .35s ease"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #1F45A8">Selected work</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em">UI/UX &amp; web design projects</h2>
+</div>
+<div class="mn-recruit" style="display: flex; align-items: center; gap: 16px">
+<span style="font-size: 14px; color: #6B5545">For recruiters</span>
+<a href="https://www.figma.com/proto/dWBZHI7EP8BYYDsTlJ6ZXM/Book-Mathilde-Neveu?node-id=2561-3515&amp;p=f&amp;t=c3xJk9dPGyN2OrTL-1&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2561%3A3515" target="_blank" rel="noopener" class="mn-btn mn-btn-ghost on-light" style="background: #EFE8DE; border: 1px solid #C69A6D; color: #2B1E17; padding: 15px 25px; border-radius: 999px; font-weight: 600; text-decoration: none"><span class="mn-desk-only">Full case studies on Figma ↗</span><span class="mn-mob-only">Figma case studies ↗</span></a>
+</div>
+</div>
+<div data-carousel="1" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 12px; border-bottom: 1px solid #2B1E17">
+<div style="display: flex; align-items: baseline; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600">Product design UI/UX</h3><span style="font-size: 14px; font-weight: 500; color: #6B5545">In-house &amp; consulting</span></div>
+</div>
+<div style="position: relative">
+<button type="button" aria-label="Previous projects" onClick="{{scrollPrev}}" aria-disabled="{{atStart}}" class="mn-btn mn-btn-arrow" style="position: absolute; top: 96px; left: -26px; z-index: 2; opacity: {{prevOp}}; transition: opacity .2s ease; width: 52px; height: 52px; border-radius: 999px; border: none; background: #2B1E17; color: #EDE6DC; box-shadow: 0 6px 16px rgba(43,30,23,0.18); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<button type="button" aria-label="Next projects" onClick="{{scrollNext}}" aria-disabled="{{atEnd}}" class="mn-btn mn-btn-arrow" style="position: absolute; top: 96px; right: -26px; z-index: 2; opacity: {{nextOp}}; transition: opacity .2s ease; width: 52px; height: 52px; border-radius: 999px; border: none; background: #2B1E17; color: #EDE6DC; box-shadow: 0 6px 16px rgba(43,30,23,0.18); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<div aria-hidden="true" style="position: absolute; top: 0; left: -24px; bottom: 16px; width: 64px; z-index: 1; pointer-events: none; background: linear-gradient(270deg, rgba(241,235,226,0) 0%, rgba(241,235,226,0.8) 100%); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); -webkit-mask-image: linear-gradient(270deg, transparent 0%, #000 100%); mask-image: linear-gradient(270deg, transparent 0%, #000 100%); transition: opacity .25s ease; opacity: {{fadeL1}}"></div>
+<div aria-hidden="true" style="position: absolute; top: 0; right: -24px; bottom: 16px; width: 64px; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(241,235,226,0) 0%, rgba(241,235,226,0.8) 100%); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 100%); transition: opacity .25s ease; opacity: {{fadeR1}}"></div>
+<div data-track="1" data-per="3" class="mn-track" onScroll="{{onTrackScroll}}" style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scroll-padding: 0 24px; padding: 14px 24px 40px; margin: -14px -24px -24px">
+<div style="flex: 0 0 calc((100% - 96px) / 3); min-width: 280px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<img src="assets/5139bc545d70d48cf2a0d26124015403.jpg" alt="Michelin Dealer Locator screens, map and dealer list" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #E9E9E9">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Michelin · B2C website</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Redesigning the Dealer Locator</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Full redesign of the garage search journey for the B2C website.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #2B1E17">Live on michelin.fr (France) · 1-year project · France + India team</p>
+<a href="https://www.michelin.fr/auto/dealer-locator" target="_blank" rel="noopener" class="mn-link-t" style="align-self: flex-start; font-size: 15px; font-weight: 600; color: #1F45A8">See it live on michelin.fr ↗</a>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Product UI/UX</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">B2C</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Desktop &amp; mobile</span></div>
+</div>
+<div style="flex: 0 0 calc((100% - 96px) / 3); min-width: 280px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<img src="assets/01d51e0f479c7f6e821915fe13bf3f64.jpg" alt="Decathlon Singapore Scan &amp; Pay app screens" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #EEF0F4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Decathlon Singapore · Mobile app</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">The first Decathlon SG app, with Scan &amp; Pay</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">iOS and Android app for online shopping and checkout-free payment in store.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #2B1E17">Scan &amp; Pay: ~15–25% of in-store transactions (Scandit case study)</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Product UI/UX</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">B2C</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Mobile</span></div>
+</div>
+<div style="flex: 0 0 calc((100% - 96px) / 3); min-width: 280px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<img src="assets/1dc55e5a02ffdadc5b21703838b6b14c.jpg" alt="Decathlon Singapore product page, desktop and mobile" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #F2F4F8">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Decathlon Singapore · E-commerce</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Rethinking the product page</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">A clearer product detail page to help shoppers decide and lift conversion.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #2B1E17">One template for 6,000+ products across 60 sports</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Product UI/UX</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">B2C</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Desktop &amp; mobile</span></div>
+</div>
+<div style="flex: 0 0 calc((100% - 96px) / 3); min-width: 280px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<img src="assets/1193f086ecff94b28919790d1afb07b8.jpg" alt="Enedis field app screens on two phones" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #0759B0">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Enedis · Internal desktop app</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">RACING, an app for electrical installations</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Product design for B2i RACING, the internal desktop tool used to manage electrical installation requests.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #2B1E17">7 Scrum teams · 2-week sprints · Figma &amp; Storybook</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Product UI/UX</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">B2I</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Desktop</span></div>
+</div>
+<div style="flex: 0 0 calc((100% - 96px) / 3); min-width: 280px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<img src="assets/b3f16ac8dad6ba05ebc311092edd3a25.jpg" alt="CMA CGM schedule search and results screens" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #EEEEF4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">CMA CGM · B2B platform</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Designing a B2B booking platform</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">UX/UI design for the booking platform CMA CGM business customers use to ship their cargo.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Product UI/UX</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">B2B</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #E3ECFB; color: #1F45A8">Desktop</span></div>
+</div>
+</div>
+</div>
+<div aria-hidden="true" style="position: relative; height: 3px; border-radius: 2px; background: #DCD2C4; margin-top: 8px"><div style="position: absolute; top: 0; height: 3px; width: 60%; border-radius: 2px; background: #2F5FD0; transition: left .2s ease; left: {{progL}}%"></div></div>
+</div>
+<div class="mn-web-grid" onScroll="{{onTrackScroll3}}" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<h3 style="grid-column: 1 / -1; margin: 16px 0 0; padding-bottom: 12px; border-bottom: 1px solid #2B1E17; font-size: 18px; font-weight: 600">Web design<span style="margin-left: 12px; font-size: 14px; font-weight: 500; color: #6B5545">Freelance</span></h3>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<img src="assets/16d04676c84c0140d74b04dc0ba6ef4b.jpg" alt="Sovages website pages: hero, partner venues and founders" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #00162D">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Sovages · Website creation</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Nature-based team retreats</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Brand identity and WordPress website designed from scratch, with a warm outdoor feel that makes teams want to leave the office behind.</p>
+<a href="https://sovages.com" target="_blank" rel="noopener" class="mn-link-t" style="align-self: flex-start; margin-top: auto; font-size: 15px; font-weight: 600; color: #1F45A8">See it live on sovages.com ↗</a>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: rgb(227, 236, 251); color: rgb(31, 69, 168)">Web design</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: rgb(227, 236, 251); color: rgb(31, 69, 168)">Claude AI</span></div>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<img src="assets/1bdc40be758e2e2a9ad92ce5443a5ddc.jpg" alt="La French Tech Singapore website on desktop and mobile" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #E5EDF8">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">La French Tech Singapore · Website redesign</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">A showcase for French tech companies in Singapore</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">UX audit and redesign of frenchtech.sg, ahead of the community's 10th anniversary in 2027.</p>
+<a href="https://frenchtech.sg/" target="_blank" rel="noopener" class="mn-link-t" style="align-self: flex-start; margin-top: auto; font-size: 15px; font-weight: 600; color: #1F45A8">See it live on frenchtech.sg ↗</a>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: rgb(227, 236, 251); color: rgb(31, 69, 168)">Web design</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: rgb(227, 236, 251); color: rgb(31, 69, 168)">HubSpot</span></div>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; color: #3A2A22; text-decoration: none">
+<div style="position: relative; height: 240px; border-radius: 14px; box-sizing: border-box; border: 1.5px dashed #C69A6D; background: #F1EBE2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 24px">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #2B1E17; color: #EDE6DC; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase"><span style="width: 7px; height: 7px; border-radius: 50%; background: #A9CBF2"></span>In progress</span>
+<span style="font-family: Newsreader, serif; font-style: italic; font-size: 22px; color: #6B5545">Calm, slow, mobile first</span>
+</div>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Yoga studio</p>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">A booking site that breathes</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Redesign for a yoga studio: a calmer homepage and class booking in three taps.</p>
+<span style="margin-top: auto; font-size: 15px; font-weight: 600; color: #6B5545">Coming soon</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 8px"><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: rgb(227, 236, 251); color: rgb(31, 69, 168)">Web design</span><span style="font-size: 12px; padding: 5px 11px; border-radius: 999px; background: rgb(227, 236, 251); color: rgb(31, 69, 168)">Branding</span></div>
+</div>
+</div>
+<div aria-hidden="true" class="mn-web-bar" style="display: none; position: relative; height: 3px; border-radius: 2px; background: #DCD2C4; margin-top: -16px"><div style="position: absolute; top: 0; height: 3px; width: 38%; border-radius: 2px; background: #2F5FD0; transition: left .2s ease; left: {{progL3}}%"></div></div>
+</div>
+</section>
+
+<!-- OTHER WORK -->
+<section id="videos" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: sticky; top: {{stackTop1}}px; z-index: 1; overflow: hidden; background: #F1EBE2; padding: 0 32px 120px">
+<div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(56,93,186,0.30) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(circle at 0% 0%, #000 0%, transparent 30%); mask-image: radial-gradient(circle at 0% 0%, #000 0%, transparent 30%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(47,95,208,0.30) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 36%); mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 36%)"></div>
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(circle, rgba(47,95,208,0.75) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotVM}}; mask-image: {{spotVM}}; opacity: {{spotVO}}; transition: opacity .35s ease"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #1F45A8">Other work</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em">Graphic design, video &amp; motion</h2>
+</div>
+<div data-carousel="1" style="display: flex; flex-direction: column; gap: 16px">
+<div style="position: relative">
+<button type="button" aria-label="Previous works" onClick="{{scrollPrev}}" aria-disabled="{{atStart2}}" class="mn-btn mn-btn-arrow" style="position: absolute; top: 96px; left: -26px; z-index: 2; opacity: {{prevOp2}}; transition: opacity .2s ease; width: 52px; height: 52px; border-radius: 999px; border: none; background: #2B1E17; color: #EDE6DC; box-shadow: 0 6px 16px rgba(43,30,23,0.18); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<button type="button" aria-label="Next works" onClick="{{scrollNext}}" aria-disabled="{{atEnd2}}" class="mn-btn mn-btn-arrow" style="position: absolute; top: 96px; right: -26px; z-index: 2; opacity: {{nextOp2}}; transition: opacity .2s ease; width: 52px; height: 52px; border-radius: 999px; border: none; background: #2B1E17; color: #EDE6DC; box-shadow: 0 6px 16px rgba(43,30,23,0.18); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<div aria-hidden="true" style="position: absolute; top: 0; left: -24px; bottom: 16px; width: 64px; z-index: 1; pointer-events: none; background: linear-gradient(270deg, rgba(241,235,226,0) 0%, rgba(241,235,226,0.8) 100%); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); -webkit-mask-image: linear-gradient(270deg, transparent 0%, #000 100%); mask-image: linear-gradient(270deg, transparent 0%, #000 100%); transition: opacity .25s ease; opacity: {{fadeL2}}"></div>
+<div aria-hidden="true" style="position: absolute; top: 0; right: -24px; bottom: 16px; width: 64px; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(241,235,226,0) 0%, rgba(241,235,226,0.8) 100%); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 100%); transition: opacity .25s ease; opacity: {{fadeR2}}"></div>
+<div data-track="1" data-per="4" class="mn-track" onScroll="{{onTrackScroll2}}" style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scroll-padding: 0 24px; padding: 14px 24px 40px; margin: -14px -24px -24px">
+<div style="flex: 0 0 calc((100% - 120px) / 4); min-width: 240px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/fe7b20e39fcb12d1dc2736de81bbbee3.jpg" alt="Sovages logo on a dark blue background" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #00162D">
+<p style="margin: 0; font-size: 12px; line-height: 1.4; min-height: 2.8em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Visual identity &amp; illustration</p>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Sovages brand identity</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Brand guidelines and illustrations created for Sovages, from the logo to its visual universe.</p>
+</div>
+<div style="flex: 0 0 calc((100% - 120px) / 4); min-width: 240px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; height: 240px; border-radius: 14px; overflow: hidden; background: #E0CFC7"><img src="assets/a49731af44ff395c375d17c2b1445379.jpg" alt="Repetto greeting card illustration: Paris Opera facade and paper mountains" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"><a href="https://vimeo.com/196857590" target="_blank" rel="noopener" aria-label="Play the Repetto greeting card video on Vimeo" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 56px; border-radius: 50%; background: rgba(43,30,23,0.85); color: #EDE6DC; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(43,30,23,0.3)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></a></div>
+<p style="margin: 0; font-size: 12px; line-height: 1.4; min-height: 2.8em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Motion design</p>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Repetto</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Animated greeting card for the Paris ballet shoe brand.</p>
+<a href="https://vimeo.com/196857590" target="_blank" rel="noopener" class="mn-link-t" style="align-self: flex-start; margin-top: auto; font-size: 15px; font-weight: 600; color: #1F45A8">Watch on Vimeo ↗</a>
+</div>
+<div style="flex: 0 0 calc((100% - 120px) / 4); min-width: 240px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/3d54b82945e3fc23b1c7674d4772f194.jpg" alt="Demanut flyer, front and back" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 50%; border-radius: 14px; background: #6FB5AC">
+<p style="margin: 0; font-size: 12px; line-height: 1.4; min-height: 2.8em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Graphic design · Print</p>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Demanut</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Flyer design for a material handling equipment company: sales, rental and repair.</p>
+</div>
+<div style="flex: 0 0 calc((100% - 120px) / 4); min-width: 240px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; height: 240px; border-radius: 14px; overflow: hidden; background: #E3E4BE"><img src="assets/d7e8c8feabbcf594b829e7c6bcaed769.jpg" alt="Illustrated stegosaurus in a prehistoric landscape" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"><a href="https://vimeo.com/172389257" target="_blank" rel="noopener" aria-label="Play the Le Havre Natural History Museum video on Vimeo" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 56px; border-radius: 50%; background: rgba(43,30,23,0.85); color: #EDE6DC; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(43,30,23,0.3)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></a></div>
+<p style="margin: 0; font-size: 12px; line-height: 1.4; min-height: 2.8em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Motion design · Illustration</p>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Le Havre Natural History Museum</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">7 illustrated motion design videos for the museum's Paleontology exhibition.</p>
+<a href="https://vimeo.com/172389257" target="_blank" rel="noopener" class="mn-link-t" style="align-self: flex-start; margin-top: auto; font-size: 15px; font-weight: 600; color: #1F45A8">Watch on Vimeo ↗</a>
+</div>
+<div style="flex: 0 0 calc((100% - 120px) / 4); min-width: 240px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; height: 240px; border-radius: 14px; overflow: hidden; background: #DCCBBE"><img src="assets/7cc7c64bb7d62dbaf87e29cb31bdf653.jpg" alt="Noice botanical toothpaste bottle with a plant and lips illustration" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"><a href="https://vimeo.com/426646281" target="_blank" rel="noopener" aria-label="Play the Noice motion design video on Vimeo" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 56px; border-radius: 50%; background: rgba(43,30,23,0.85); color: #EDE6DC; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(43,30,23,0.3)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></a></div>
+<p style="margin: 0; font-size: 12px; line-height: 1.4; min-height: 2.8em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Motion design</p>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Noice</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Motion design video for a natural, eco-friendly and refillable toothpaste.</p>
+<a href="https://vimeo.com/426646281" target="_blank" rel="noopener" class="mn-link-t" style="align-self: flex-start; margin-top: auto; font-size: 15px; font-weight: 600; color: #1F45A8">Watch on Vimeo ↗</a>
+</div>
+<div style="flex: 0 0 calc((100% - 120px) / 4); min-width: 240px; box-sizing: border-box; scroll-snap-align: start; background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; height: 240px; border-radius: 14px; overflow: hidden; background: #2F3A2A"><img src="assets/d47e9e4e65e8d652e270e4925b754fbd.jpg" alt="Drone shot of a forested valley in Kyrgyzstan with the film title" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"><a href="https://www.youtube.com/watch?v=gjq7t3b79BI" target="_blank" rel="noopener" aria-label="Play the Kyrgyzstan drone film on YouTube" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 56px; border-radius: 50%; background: rgba(43,30,23,0.85); color: #EDE6DC; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(43,30,23,0.3)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></a></div>
+<p style="margin: 0; font-size: 12px; line-height: 1.4; min-height: 2.8em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5545">Drone · Video editing</p>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600">Kyrgyzstan</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Drone travel film, from filming to editing.</p>
+<a href="https://www.youtube.com/watch?v=gjq7t3b79BI" target="_blank" rel="noopener" class="mn-link-t" style="align-self: flex-start; margin-top: auto; font-size: 15px; font-weight: 600; color: #1F45A8">Watch on YouTube ↗</a>
+</div>
+</div>
+</div>
+<div aria-hidden="true" style="position: relative; height: 3px; border-radius: 2px; background: #DCD2C4; margin-top: 8px"><div style="position: absolute; top: 0; height: 3px; width: 66%; border-radius: 2px; background: #2F5FD0; transition: left .2s ease; left: {{progL2}}%"></div></div>
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: sticky; top: {{stackTop2}}px; z-index: 2; overflow: hidden; isolation: isolate; padding: 120px 32px; border-radius: 40px 40px 0 0; box-shadow: 0 -24px 48px rgba(43,30,23,0.22); color: #EDE6DC; background: radial-gradient(circle at 90% 10%, rgba(198,154,109,0.26) 0%, rgba(198,154,109,0) 45%), radial-gradient(circle at 5% 95%, rgba(79,139,255,0.12) 0%, rgba(79,139,255,0) 40%), linear-gradient(160deg, #2B1E17 0%, #1C130F 100%)">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(237,230,220,0.55) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotPM}}; mask-image: {{spotPM}}; opacity: {{spotPO}}; transition: opacity .35s ease"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(circle, rgba(169,203,242,0.26) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(circle at 100% 0%, #000 0%, transparent 40%); mask-image: radial-gradient(circle at 100% 0%, #000 0%, transparent 40%)"></div>
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #C69A6D">Process</p><h2 style="margin: 0; font-size: 48px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em">How I work</h2></div>
+<p style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.6; color: #D9CFC2">Four clear steps, with you at every one. For a website, count from a few days to a few weeks, depending on the scope.</p>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid rgba(237,230,220,0.35); padding-top: 20px"><span style="font-family: Newsreader, serif; font-style: italic; font-size: 40px; font-weight: 400; font-variation-settings: 'opsz' 72; color: #C69A6D">01</span><h3 style="margin: 0; font-size: 20px; font-weight: 600">Understand</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D9CFC2">Audit of the existing product or site, user interviews, business goals.</p><p style="margin: 0; font-size: 14px"><span style="font-weight: 600">You get:</span> Audit, personas, priorities</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(237,230,220,0.18); font-size: 13px; color: #A9CBF2">AI · Summarising research and interviews</p></li><li style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid rgba(237,230,220,0.35); padding-top: 20px"><span style="font-family: Newsreader, serif; font-style: italic; font-size: 40px; font-weight: 400; font-variation-settings: 'opsz' 72; color: #C69A6D">02</span><h3 style="margin: 0; font-size: 20px; font-weight: 600">Design</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D9CFC2">User flows, wireframes, UI and clickable prototypes, reviewed with you at each step.</p><p style="margin: 0; font-size: 14px"><span style="font-weight: 600">You get:</span> Figma prototype, UI kit</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(237,230,220,0.18); font-size: 13px; color: #A9CBF2">AI · Exploring more layout and copy options</p></li><li style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid rgba(237,230,220,0.35); padding-top: 20px"><span style="font-family: Newsreader, serif; font-style: italic; font-size: 40px; font-weight: 400; font-variation-settings: 'opsz' 72; color: #C69A6D">03</span><h3 style="margin: 0; font-size: 20px; font-weight: 600">Build</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D9CFC2">Design system and developer handoff, or a live, responsive website I build myself.</p><p style="margin: 0; font-size: 14px"><span style="font-weight: 600">You get:</span> Specs or a live site</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(237,230,220,0.18); font-size: 13px; color: #A9CBF2">AI · Faster builds and QA</p></li><li style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid rgba(237,230,220,0.35); padding-top: 20px"><span style="font-family: Newsreader, serif; font-style: italic; font-size: 40px; font-weight: 400; font-variation-settings: 'opsz' 72; color: #C69A6D">04</span><h3 style="margin: 0; font-size: 20px; font-weight: 600">Improve</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D9CFC2">Testing and iterations after launch, plus content and motion to bring it to life.</p><p style="margin: 0; font-size: 14px"><span style="font-weight: 600">You get:</span> Iterations, content, motion</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(237,230,220,0.18); font-size: 13px; color: #A9CBF2">AI · Content drafts and visual variations</p></li>
+</ol>
+</div>
+</section>
+
+<!-- ABOUT + CONTACT (one continuous gradient) -->
+<div style="position: relative; z-index: 3; flex: 1 0 auto; display: flex; flex-direction: column; background: #EFE8DE; border-radius: 40px 40px 0 0; box-shadow: 0 -24px 48px rgba(43,30,23,0.22)">
+<section id="about" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; padding: 120px 32px">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(47,95,208,0.75) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotAM}}; mask-image: {{spotAM}}; opacity: {{spotAO}}; transition: opacity .35s ease"></div>
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 72px">
+<div style="flex: 0 1 440px; min-width: 280px; position: relative">
+<img src="assets/7db21e9f485930ca384189b817c218a5.jpg" alt="Mathilde Neveu in London" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 50%; border-radius: 24px; box-shadow: 0 24px 48px rgba(43,30,23,0.18)">
+<div style="position: absolute; right: -24px; bottom: 32px; background: #2B1E17; color: #EDE6DC; border-radius: 16px; padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; font-size: 13px"><span style="font-weight: 600; font-size: 15px">Trained in Paris</span><span style="color: #D9CFC2">France → Singapore</span></div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #1F45A8">About me</p>
+<h2 style="margin: 0; font-size: 48px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em">One designer,<br>many <em style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; font-variation-settings: 'opsz' 72; letter-spacing: -0.01em">crafts</em><span style="color: #2F5FD0">.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65">Hi, I'm Mathilde, a French designer who swapped France for Singapore. I started in graphic, web &amp; motion design, then spent years shaping digital products for brands like Decathlon, Michelin and Enedis.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A3A30">Off-screen, you'll find me wakeboarding, diving or hiking, travelling from one castle to the next, lost in a good book or hunting for second-hand treasures. That mix shapes how I work: curious, organised, with an eye for warm details, and always human.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span style="padding: 10px 18px; border-radius: 999px; background: #D6E5F9; color: #1F45A8; font-size: 15px; font-weight: 600">Product design UI/UX</span>
+<span style="padding: 10px 18px; border-radius: 999px; background: #D6E5F9; color: #1F45A8; font-size: 15px; font-weight: 600">Web design</span>
+<span style="padding: 10px 18px; border-radius: 999px; background: #D6E5F9; color: #1F45A8; font-size: 15px; font-weight: 600">AI tools</span>
+<span style="padding: 10px 18px; border-radius: 999px; background: #D6E5F9; color: #1F45A8; font-size: 15px; font-weight: 600">Motion design</span>
+<span style="padding: 10px 18px; border-radius: 999px; background: #D6E5F9; color: #1F45A8; font-size: 15px; font-weight: 600">Community management</span>
+<span style="padding: 10px 18px; border-radius: 999px; background: #D6E5F9; color: #1F45A8; font-size: 15px; font-weight: 600">Marketing</span>
+</div>
+<a href="assets/Mathilde-Neveu-Resume.pdf" download="Mathilde-Neveu-Resume.pdf" target="_blank" rel="noopener" style="font-size: 16px; font-weight: 600">Download my resume →</a>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; padding: 0 32px 16px">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(47,95,208,0.75) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotKM}}; mask-image: {{spotKM}}; opacity: {{spotKO}}; transition: opacity .35s ease"></div>
+<div id="contact-card" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; overflow: hidden; max-width: 1200px; margin: 0 auto; background: radial-gradient(circle at 50% 0%, rgba(198,154,109,0.32) 0%, rgba(198,154,109,0) 55%), radial-gradient(circle at 100% 100%, rgba(79,139,255,0.14) 0%, rgba(79,139,255,0) 40%), linear-gradient(160deg, #2B1E17 0%, #1C130F 100%); color: #EDE6DC; border-radius: 28px; padding: 56px 48px; box-sizing: border-box; display: flex; justify-content: center; text-align: center">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(237,230,220,0.55) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotCM}}; mask-image: {{spotCM}}; opacity: {{spotCO}}; transition: opacity .35s ease"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(circle, rgba(169,203,242,0.28) 1.2px, transparent 1.8px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(ellipse at 50% 100%, #000 0%, transparent 55%); mask-image: radial-gradient(ellipse at 50% 100%, #000 0%, transparent 55%)"></div>
+<div style="max-width: 640px; display: flex; flex-direction: column; align-items: center; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #C69A6D">Contact</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em; color: #ede6dc">Have a project or a <em style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; font-variation-settings: &quot;opsz&quot; 72; letter-spacing: -0.01em">role</em> in mind&nbsp;?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9CFC2">Recruiters and future clients welcome. I reply within 48 hours.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-top: 8px">
+<a href="mailto:mathildeneveu.graphisme@gmail.com" class="mn-btn mn-btn-fill" style="background: linear-gradient(135deg, #C2DAF7 0%, #A9CBF2 55%, #93BCEF 100%); color: #2B1E17; padding: 16px 26px; border-radius: 999px; font-weight: 600; text-decoration: none">Email me</a>
+<a href="https://wa.me/6580809219" class="mn-btn mn-btn-ghost" style="border: 1px solid #C69A6D; color: #EDE6DC; padding: 15px 25px; border-radius: 999px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4Z"></path><path d="M9 9.5c.3 2 2 4.2 4.6 5l1.2-1.2 1.8.9-.4 1.6c-3.5.3-7.6-3.2-8-6.9l1.5-.6.9 1.8Z"></path></svg>WhatsApp</a>
+<a href="https://www.linkedin.com/in/mathilde-neveu-03694095" target="_blank" rel="noopener" class="mn-btn mn-btn-ghost" style="border: 1px solid #C69A6D; color: #EDE6DC; padding: 15px 25px; border-radius: 999px; font-weight: 600; text-decoration: none">LinkedIn</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer id="footer" onMouseMove="{{onSpotMove}}" onMouseLeave="{{onSpotLeave}}" style="position: relative; isolation: isolate; margin-top: auto; border-top: 1px solid #DCD2C4; padding: 28px 32px">
+<div aria-hidden="true" class="mn-spot" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(circle, rgba(47,95,208,0.75) 1.4px, transparent 2.1px); background-size: 22px 22px; -webkit-mask-image: {{spotFM}}; mask-image: {{spotFM}}; opacity: {{spotFO}}; transition: opacity .35s ease"></div>
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<div style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px 32px">
+<span role="img" aria-label="Mathilde Neveu" style="display: flex; align-items: baseline; gap: 5px; line-height: 1; color: #2B1E17"><span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; font-variation-settings: 'opsz' 72; letter-spacing: -0.7px; font-size: 32px">Mathilde</span><span style="font-family: Figtree, sans-serif; font-weight: 700; letter-spacing: -1px; font-size: 29px">Neveu<span style="color: #2F5FD0; margin-left: 0.06em">.</span></span></span>
+<p style="margin: 0; font-size: 13px; color: #6B5545; text-align: center">© 2027 Mathilde Neveu · Singapore &amp; France</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 28px; font-size: 15px; font-weight: 500"><a href="https://www.linkedin.com/in/mathilde-neveu-03694095" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.figma.com/proto/dWBZHI7EP8BYYDsTlJ6ZXM/Book-Mathilde-Neveu?node-id=2561-3515&amp;p=f&amp;t=c3xJk9dPGyN2OrTL-1&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2561%3A3515" target="_blank" rel="noopener">Figma portfolio ↗</a><a href="assets/Mathilde-Neveu-Resume.pdf" download="Mathilde-Neveu-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</template>
+<script src="runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  static FR = {"Services": "Services", "Work": "Projets", "About": "À propos", "Let's talk": "Discutons", "Product designer · AI web designer · Digital communication & content": "Product designer · Web designer IA · Communication & contenu digital", "Digital experiences that feel": "Des expériences digitales qui restent", "human": "humaines", "Apps, platforms and websites, from user research to launch, plus the visuals and motion that bring them to life. Product design at heart, web and content by passion.": "Applications, plateformes et sites web, de la recherche utilisateur à la mise en ligne, visuels et motion compris. Product designer avant tout, passionnée de web et de contenu.", "See my work": "Voir mes projets", "Work with me": "Travailler avec moi", "French designer based in Singapore · Open to freelance & full-time roles": "Designer française basée à Singapour · Ouverte au freelance et aux CDI", "They trusted me": "Ils m'ont fait confiance", "Designed by a human": "Conçu par une humaine", "Sped up by AI": "Accéléré par l'IA", "Let's talk about your project": "Parlons de votre projet", "Website redesign": "Refonte de site web", "UX audit of your current site, then a clearer, faster and more modern version.": "Un audit UX de votre site actuel, puis une version plus claire, plus rapide et plus moderne.", "Website in days": "Un site en quelques jours", "A new site designed and built with AI tools: structure, copy, visuals and launch.": "Un nouveau site conçu et développé avec l'IA : structure, textes, visuels et mise en ligne.", "Brand & content": "Marque & contenu", "Logo, social visuals and content to bring your brand to life on every channel.": "Logo, visuels pour les réseaux et contenus pour faire vivre votre marque sur tous les canaux.", "Selected work": "Projets choisis", "UI/UX & web design projects": "Projets UI/UX & web design", "For recruiters": "Pour les recruteurs", "Full case studies on Figma ↗": "Études de cas complètes sur Figma ↗", "Figma case studies ↗": "Études de cas Figma ↗", "Product design UI/UX": "Product design UI/UX", "In-house & consulting": "Mission de conseil en entreprise", "Michelin · B2C website": "Michelin · Site B2C", "Redesigning the Dealer Locator": "Refonte du Dealer Locator", "Full redesign of the garage search journey for the B2C website.": "Refonte complète du parcours de recherche de garage pour le site B2C.", "Live on michelin.fr (France) · 1-year project · France + India team": "En ligne sur michelin.fr · Projet d'un an · Équipe France + Inde", "See it live on michelin.fr ↗": "Voir le site michelin.fr ↗", "Desktop & mobile": "Desktop & mobile", "Decathlon Singapore · Mobile app": "Decathlon Singapore · Application mobile", "The first Decathlon SG app, with Scan & Pay": "La première app Decathlon SG, avec Scan & Pay", "iOS and Android app for online shopping and checkout-free payment in store.": "App iOS et Android pour acheter en ligne et payer en magasin sans passer en caisse.", "Scan & Pay: ~15–25% of in-store transactions (Scandit case study)": "Scan & Pay : ~15 à 25 % des transactions en magasin (étude de cas Scandit)", "Decathlon Singapore · E-commerce": "Decathlon Singapore · E-commerce", "Rethinking the product page": "Repenser la fiche produit", "A clearer product detail page to help shoppers decide and lift conversion.": "Une fiche produit plus claire pour aider à choisir et augmenter la conversion.", "One template for 6,000+ products across 60 sports": "Un seul modèle pour plus de 6 000 produits et 60 sports", "Enedis · Internal desktop app": "Enedis · Application desktop interne", "RACING, an app for electrical installations": "RACING, une application pour les raccordements électriques", "Product design for B2i RACING, the internal desktop tool used to manage electrical installation requests.": "Product design de RACING, l'outil desktop interne qui gère les demandes de raccordement électrique.", "7 Scrum teams · 2-week sprints · Figma & Storybook": "7 équipes Scrum · Sprints de 2 semaines · Figma & Storybook", "CMA CGM · B2B platform": "CMA CGM · Plateforme B2B", "Designing a B2B booking platform": "Concevoir une plateforme de réservation B2B", "UX/UI design for the booking platform CMA CGM business customers use to ship their cargo.": "Design UX/UI de la plateforme de réservation utilisée par les clients professionnels de CMA CGM pour expédier leurs marchandises.", "Web design": "Web design", "Freelance": "Freelance", "Sovages · Website creation": "Sovages · Création de site web", "Nature-based team retreats": "Des séminaires d'équipe en pleine nature", "Brand identity and WordPress website designed from scratch, with a warm outdoor feel that makes teams want to leave the office behind.": "Identité visuelle et site WordPress créés de zéro, avec un univers chaleureux et outdoor qui donne envie aux équipes de quitter le bureau.", "See it live on sovages.com ↗": "Voir le site sovages.com ↗", "La French Tech Singapore · Website redesign": "La French Tech Singapore · Refonte de site web", "A showcase for French tech companies in Singapore": "La vitrine des entreprises tech françaises à Singapour", "UX audit and redesign of frenchtech.sg, ahead of the community's 10th anniversary in 2027.": "Audit UX et refonte de frenchtech.sg, en vue des 10 ans de la communauté en 2027.", "See it live on frenchtech.sg ↗": "Voir le site frenchtech.sg ↗", "In progress": "En cours", "Calm, slow, mobile first": "Calme, lent, mobile first", "Yoga studio": "Studio de yoga", "A booking site that breathes": "Un site de réservation qui respire", "Redesign for a yoga studio: a calmer homepage and class booking in three taps.": "Refonte pour un studio de yoga : une page d'accueil plus apaisée et la réservation d'un cours en trois clics.", "Coming soon": "Bientôt", "Other work": "Autres projets", "Graphic design, video & motion": "Graphisme, vidéo & motion", "Visual identity & illustration": "Identité visuelle & illustration", "Sovages brand identity": "Identité visuelle Sovages", "Brand guidelines and illustrations created for Sovages, from the logo to its visual universe.": "Charte graphique et illustrations créées pour Sovages, du logo à tout son univers visuel.", "Animated greeting card for the Paris ballet shoe brand.": "Carte de vœux animée pour la marque parisienne de chaussons de danse.", "Watch on Vimeo ↗": "Voir sur Vimeo ↗", "Graphic design · Print": "Graphisme · Print", "Flyer design for a material handling equipment company: sales, rental and repair.": "Création de flyers pour une entreprise de matériel de manutention : vente, location et réparation.", "Le Havre Natural History Museum": "Muséum d'histoire naturelle du Havre", "7 illustrated motion design videos for the museum's Paleontology exhibition.": "7 vidéos illustrées en motion design pour l'exposition Paléontologie du muséum.", "Motion design video for a natural, eco-friendly and refillable toothpaste.": "Vidéo en motion design pour un dentifrice naturel, écoresponsable et rechargeable.", "Drone · Video editing": "Drone · Montage vidéo", "Kyrgyzstan": "Kirghizistan", "Drone travel film, from filming to editing.": "Film de voyage au drone, du tournage au montage.", "Watch on YouTube ↗": "Voir sur YouTube ↗", "Process": "Méthode", "How I work": "Comment je travaille", "Four clear steps, with you at every one. For a website, count from a few days to a few weeks, depending on the scope.": "Quatre étapes claires, avec vous à chacune. Pour un site web, comptez de quelques jours à quelques semaines selon le projet.", "Understand": "Comprendre", "Audit of the existing product or site, user interviews, business goals.": "Audit du produit ou du site existant, entretiens utilisateurs, objectifs business.", "You get:": "Vous recevez :", "Audit, personas, priorities": "Audit, personas, priorités", "AI · Summarising research and interviews": "IA · Synthèse de la recherche et des entretiens", "Design": "Concevoir", "User flows, wireframes, UI and clickable prototypes, reviewed with you at each step.": "Parcours utilisateurs, wireframes, UI et prototypes cliquables, validés avec vous à chaque étape.", "Figma prototype, UI kit": "Prototype Figma, UI kit", "AI · Exploring more layout and copy options": "IA · Explorer plus de pistes de mise en page et de textes", "Build": "Construire", "Design system and developer handoff, or a live, responsive website I build myself.": "Design system et livraison aux développeurs, ou un site responsive que je mets en ligne moi-même.", "Specs or a live site": "Specs ou site en ligne", "AI · Faster builds and QA": "IA · Développement et tests plus rapides", "Improve": "Améliorer", "Testing and iterations after launch, plus content and motion to bring it to life.": "Tests et itérations après la mise en ligne, avec du contenu et du motion pour le faire vivre.", "Iterations, content, motion": "Itérations, contenu, motion", "AI · Content drafts and visual variations": "IA · Premiers jets de contenu et déclinaisons visuelles", "Trained in Paris": "Formée à Paris", "About me": "À propos", "One designer,": "Une designer,", "many": "plusieurs", "crafts": "métiers", "Hi, I'm Mathilde, a French designer who swapped France for Singapore. I started in graphic, web & motion design, then spent years shaping digital products for brands like Decathlon, Michelin and Enedis.": "Bonjour, je suis Mathilde, designer française partie vivre à Singapour. J'ai commencé par le graphisme, le web et le motion design, puis j'ai passé plusieurs années à concevoir des produits digitaux pour des marques comme Decathlon, Michelin et Enedis.", "Off-screen, you'll find me wakeboarding, diving or hiking, travelling from one castle to the next, lost in a good book or hunting for second-hand treasures. That mix shapes how I work: curious, organised, with an eye for warm details, and always human.": "Loin des écrans, vous me trouverez en wakeboard, en plongée ou en randonnée, à voyager de château en château, plongée dans un bon livre ou à chiner des trésors de seconde main. Ce mélange façonne ma façon de travailler : curieuse, organisée, attentive aux détails chaleureux, et toujours humaine.", "AI tools": "Outils IA", "Community management": "Community management", "Marketing": "Marketing", "Download my resume →": "Télécharger mon CV →", "Contact": "Contact", "Have a project or a": "Un projet ou un", "role": "poste", "in mind ?": "en tête ?", "Recruiters and future clients welcome. I reply within 48 hours.": "Recruteurs et futurs clients bienvenus. Je réponds sous 48 heures.", "Email me": "M'écrire", "© 2027 Mathilde Neveu · Singapore & France": "© 2027 Mathilde Neveu · Singapour & France", "Figma portfolio ↗": "Portfolio Figma ↗", "Resume (PDF)": "CV (PDF)", "France → Singapore": "France → Singapour", "Mathilde Neveu, home": "Mathilde Neveu, accueil", "Language": "Langue", "They trusted me@aria": "Ils m'ont fait confiance", "Previous projects": "Projets précédents", "Next projects": "Projets suivants", "Previous works": "Projets précédents", "Next works": "Projets suivants", "Play the Repetto greeting card video on Vimeo": "Lire la carte de vœux Repetto sur Vimeo", "Play the Le Havre Natural History Museum video on Vimeo": "Lire la vidéo du Muséum du Havre sur Vimeo", "Play the Noice motion design video on Vimeo": "Lire la vidéo Noice sur Vimeo", "Play the Kyrgyzstan drone film on YouTube": "Lire le film Kirghizistan sur YouTube", "Switch to dark mode": "Passer en mode sombre", "Dark mode on": "Mode sombre activé", "Light mode on": "Mode clair activé", "Open menu": "Ouvrir le menu", "Close menu": "Fermer le menu", "Switch to light mode": "Passer en mode clair", "Pause logo animation": "Mettre en pause le défilement des logos", "Play logo animation": "Relancer le défilement des logos"};
+  applyLang() {
+    const lang = (this.state && this.state.lang) || this.props.lang || 'en';
+    const D = this.constructor.FR;
+    const root = document.querySelector('.mn-root'); if (!root) return;
+    if (document.documentElement.lang !== lang) document.documentElement.lang = lang;
+    const tr = (src) => { const key = src.replace(/\s+/g, ' ').trim(); if (lang !== 'fr' || !key || D[key] === undefined) return src; const m = src.match(/^(\s*)[\s\S]*?(\s*)$/); return m[1] + D[key] + m[2]; };
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n;
+    while ((n = w.nextNode())) {
+      if (n.__en === undefined || (n.nodeValue !== n.__last && n.nodeValue !== n.__en)) n.__en = n.nodeValue;
+      const t = tr(n.__en); if (n.nodeValue !== t) n.nodeValue = t; n.__last = t;
+    }
+    root.querySelectorAll('[aria-label]').forEach((el) => {
+      const cur = el.getAttribute('aria-label');
+      if (el.__ariaEn === undefined || (cur !== el.__ariaLast && cur !== el.__ariaEn)) el.__ariaEn = cur;
+      const src = el.__ariaEn; const key = src.trim();
+      const t = (lang === 'fr') ? (D[key + '@aria'] || D[key] || src) : src;
+      if (cur !== t) el.setAttribute('aria-label', t); el.__ariaLast = t;
+    });
+    root.querySelectorAll('a[href*="wa.me/"]').forEach((a) => { const h = lang === 'fr' ? 'https://wa.me/33764688501' : 'https://wa.me/6580809219'; if (a.getAttribute('href') !== h) a.setAttribute('href', h); });
+  }
+  componentDidUpdate() { this.applyLang(); }
+  navOpen() { return (this.state && typeof this.state.nav === 'boolean') ? this.state.nav : this.props.menu === 'open'; }
+  dark() { return (this.state && typeof this.state.dark === 'boolean') ? this.state.dark : this.props.theme === 'dark'; }
+  componentDidMount() {
+    this.reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.onScroll = () => {
+      if (this.raf) return;
+      this.raf = requestAnimationFrame(() => { this.raf = null; this.setState({ y: window.scrollY || 0 }); });
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    this.measure = () => { const h = window.innerHeight || 800; const v = document.getElementById('videos'); const p = document.getElementById('process'); this.setState({ st1: v ? Math.min(0, h - v.offsetHeight) : 0, st2: p ? Math.min(0, h - p.offsetHeight) : 0 }); const sa = this.props.startAt; if (sa && sa !== 'top') { const el = document.getElementById(sa); const root = document.querySelector('.mn-root'); if (el && root) { const off = Math.round(el.getBoundingClientRect().top - root.getBoundingClientRect().top); if (off !== (this.state && this.state.shift)) this.setState({ shift: off }); } } };
+    this.measure(); setTimeout(this.measure, 600); setTimeout(() => this.applyLang(), 0);
+    window.addEventListener('resize', this.measure);
+  }
+  componentWillUnmount() {
+    clearTimeout(this._tipT);
+    window.removeEventListener('scroll', this.onScroll);
+    window.removeEventListener('resize', this.measure);
+    if (this.raf) cancelAnimationFrame(this.raf);
+  }
+  renderVals() {
+    const k = this.reduce ? 0 : (this.props.parallax ?? 1);
+    const mob = typeof window !== 'undefined' && window.innerWidth <= 640;
+    const y = (this.state && this.state.y) || 0;
+    const lang = (this.state && this.state.lang) || this.props.lang || 'en';
+    const on = 'color: #2B1E17';
+    const off = 'color: rgba(237,230,220,0.78)';
+    const band = Math.max(-200, Math.min(200, (y - 2850) * 0.35 * k));
+    return {
+      photoY: Math.round(Math.min(y, 1200) * 0.14 * k),
+      haloY1: Math.round(Math.min(y, 1200) * 0.38 * k),
+      haloY2: Math.round(Math.min(y, 1200) * 0.22 * k),
+      gridY: Math.round(Math.min(y, 1200) * 0.08 * k),
+      heroTextY: Math.round(-Math.min(y, 1200) * 0.12 * k),
+      heroTextOp: (k && !mob) ? Math.max(0, 1 - Math.max(0, Math.min(y, 1200) - 280) / 520).toFixed(3) : 1,
+      ...(() => { const sp = this.state && this.state.spot; const o = {}; [['services','spotS'],['work','spotW'],['videos','spotV'],['nav-bar','spotN'],['top','spotH'],['logos','spotL'],['process','spotP'],['about','spotA'],['contact-card','spotC'],['contact','spotK'],['footer','spotF']].forEach(([id, k]) => { const on = !!(sp && sp.id === id); const keep = !!(sp && (sp.id === id || sp.last === id)); o[k + 'M'] = keep ? 'radial-gradient(circle 190px at ' + sp.x + 'px ' + sp.y + 'px, #000 0%, rgba(0,0,0,0.5) 45%, transparent 100%)' : 'radial-gradient(circle 1px at -100px -100px, #000, transparent)'; o[k + 'O'] = on ? 1 : 0; }); return o; })(),
+      onSpotMove: (e) => { e.stopPropagation(); const t = e.currentTarget; const r = t.getBoundingClientRect(); const v = { id: t.id, last: t.id, x: Math.round(e.clientX - r.left), y: Math.round(e.clientY - r.top) }; this.pendingSpot = v; if (this.spotRaf) return; this.spotRaf = requestAnimationFrame(() => { this.spotRaf = null; this.setState({ spot: this.pendingSpot }); }); },
+      onSpotLeave: (e) => { const id = e.currentTarget.id; if (this.state && this.state.spot && this.state.spot.id === id) this.setState({ spot: Object.assign({}, this.state.spot, { id: null, last: id }) }); },
+      stackTop1: (this.state && this.state.st1) || 0,
+      stackTop2: (this.state && this.state.st2) || 0,
+      leafY: Math.round(-y * 0.15 * k),
+      bandY: Math.round(band),
+      isEn: lang === 'en',
+      isFr: lang === 'fr',
+      knobX1: lang === 'fr' ? 46 : 0,
+      knobX2: lang === 'fr' ? 62 : 0,
+      enStyle: lang === 'en' ? on : off,
+      frStyle: lang === 'fr' ? on : off,
+      openExternal: (e) => { e.preventDefault(); window.open(e.currentTarget.href, '_blank', 'noopener'); },
+      scrollPrev: (e) => { const t = e.currentTarget.closest('[data-carousel]').querySelector('[data-track]'); t.scrollBy({ left: -(t.clientWidth - 48 + 24) / Number(t.dataset.per || 3), behavior: 'smooth' }); },
+      scrollNext: (e) => { const t = e.currentTarget.closest('[data-carousel]').querySelector('[data-track]'); t.scrollBy({ left: (t.clientWidth - 48 + 24) / Number(t.dataset.per || 3), behavior: 'smooth' }); },
+      atStart: !(this.state && this.state.trackStart === false),
+      atEnd: !!(this.state && this.state.trackEnd),
+      prevOp: (this.state && this.state.trackStart === false) ? 1 : 0.35,
+      nextOp: (this.state && this.state.trackEnd) ? 0.35 : 1,
+      progL: Math.round(((this.state && this.state.trackRatio) || 0) * 40),
+      onTrackScroll: (e) => { const t = e.currentTarget; const max = t.scrollWidth - t.clientWidth; const r = max > 0 ? t.scrollLeft / max : 0; this.setState({ trackStart: t.scrollLeft <= 4, trackEnd: t.scrollLeft >= max - 4, trackRatio: r }); },
+      onTrackScroll3: (e) => { const t = e.currentTarget; const max = t.scrollWidth - t.clientWidth; this.setState({ t3Ratio: max > 0 ? t.scrollLeft / max : 0 }); },
+      progL3: Math.round(((this.state && this.state.t3Ratio) || 0) * 62),
+      atStart2: !(this.state && this.state.t2Start === false),
+      atEnd2: !!(this.state && this.state.t2End),
+      prevOp2: (this.state && this.state.t2Start === false) ? 1 : 0.35,
+      nextOp2: (this.state && this.state.t2End) ? 0.35 : 1,
+      progL2: Math.round(((this.state && this.state.t2Ratio) || 0) * 34),
+      onTrackScroll2: (e) => { const t = e.currentTarget; const max = t.scrollWidth - t.clientWidth; const r = max > 0 ? t.scrollLeft / max : 0; this.setState({ t2Start: t.scrollLeft <= 4, t2End: t.scrollLeft >= max - 4, t2Ratio: r }); },
+      fadeL1: (this.state && this.state.trackStart === false) ? 1 : 0,
+      fadeR1: (this.state && this.state.trackEnd) ? 0 : 1,
+      fadeL2: (this.state && this.state.t2Start === false) ? 1 : 0,
+      fadeR2: (this.state && this.state.t2End) ? 0 : 1,
+      setEn: () => this.setState({ lang: 'en' }),
+      setFr: () => this.setState({ lang: 'fr' }),
+      isDark: this.dark(),
+      isLight: !this.dark(),
+      shiftY: -((this.state && this.state.shift) || 0),
+      navOpen: this.navOpen(),
+      navClosed: !this.navOpen(),
+      navClass: this.navOpen() ? 'mn-nav-open' : '',
+      menuLabel: this.navOpen() ? 'Close menu' : 'Open menu',
+      toggleNav: () => this.setState({ nav: !this.navOpen() }),
+      closeNav: () => { if (this.navOpen()) this.setState({ nav: false }); },
+      themeClass: this.dark() ? 'mn-dark' : 'mn-light',
+      themeLabel: this.dark() ? 'Switch to light mode' : 'Switch to dark mode',
+      toggleTheme: () => { this.setState({ dark: !this.dark(), tip: true }); clearTimeout(this._tipT); this._tipT = setTimeout(() => this.setState({ tip: false }), 2600); },
+      themeTip: this.dark() ? 'Dark mode on' : 'Light mode on',
+      tipClass: (this.state && this.state.tip) ? 'mn-tip-on' : '',
+      marqueeOff: !!(this.state && this.state.mqOff),
+      marqueeOn: !(this.state && this.state.mqOff),
+      marqueeClass: (this.state && this.state.mqOff) ? 'is-paused' : '',
+      marqueeLabel: (this.state && this.state.mqOff) ? 'Play logo animation' : 'Pause logo animation',
+      toggleMarquee: () => this.setState({ mqOff: !(this.state && this.state.mqOff) }),
+      projects: [
+        { label: 'Redesign 01', tag: 'Web redesign · AI', title: '[Concept redesign 01, brand name]' },
+        { label: 'Redesign 02', tag: 'Web redesign · AI', title: '[Concept redesign 02, brand name]' },
+        { label: 'Redesign 03', tag: 'Web redesign · AI', title: '[Concept redesign 03, brand name]' }
+      ],
+      videos: [
+        { title: 'From the Sky, drone reel', tag: 'Drone filming & editing' },
+        { title: 'Motion design reel', tag: 'Motion design · After Effects' }
+      ]
+    };
+  }
+}
+DC.mount(Component, document.getElementById('tpl'), document.getElementById('app'), {"parallax": 1, "theme": "light", "lang": "en", "menu": "closed", "startAt": "top"});
+</script>
+</body>
+</html>
