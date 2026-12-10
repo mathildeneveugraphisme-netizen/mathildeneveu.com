@@ -95,7 +95,8 @@ a{color:#2F5FD0}a:hover{color:#1F45A8}
 @media (hover: none){.mn-spot{display:none !important}}
 @media (prefers-reduced-motion: reduce){.mn-knob,.mn-lang-btn{transition:none}}
 @media (max-width: 640px){
-#top{padding:52px 20px 64px !important}
+#top{padding:52px 20px 48px !important}
+.mn-hero-photo img{aspect-ratio:1 / 1 !important;object-position:50% 25% !important;transform:none !important}
 #nav-bar{margin:-52px -20px 40px !important}
 .mn-nav{padding:14px 20px !important;flex-wrap:nowrap !important}
 .mn-logo [style*="font-size: 32px"]{font-size:26px !important}
@@ -538,7 +539,7 @@ class Component extends DCLogic {
     if (this.raf) cancelAnimationFrame(this.raf);
   }
   renderVals() {
-    const k = this.reduce ? 0 : (this.props.parallax ?? 1);
+    const k = (this.reduce || (typeof window !== 'undefined' && window.innerWidth <= 640)) ? 0 : (this.props.parallax ?? 1);
     const mob = typeof window !== 'undefined' && window.innerWidth <= 640;
     const y = (this.state && this.state.y) || 0;
     const lang = (this.state && this.state.lang) || this.props.lang || 'en';
